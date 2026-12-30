@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-30T12:31:31+02:00",
+ "generated_at": "2026-12-30T12:32:01+02:00",
  "channel": "@hekayat3elfagr",
  "name": "حكايات3الفجر",
  "subs": 48,
- "subs_delta": null,
+ "subs_delta": 0,
  "video_count": 24,
- "total_views_recent": 6094,
- "views_delta_total": null,
+ "total_views_recent": 6085,
+ "views_delta_total": -9,
  "new_video_ids": [],
  "videos": [
   {
    "id": "VvXcx-a81HY",
    "title": "رجع من ليبيا بعد ٣٥ سنة.. لقى شهادة وفاة باسمه",
-   "views": 4,
+   "views": 0,
    "age": "2h ago",
    "duration": "12:11",
    "url": "https://youtu.be/VvXcx-a81HY",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "4RjivuEt7zE",
@@ -25,7 +25,7 @@
    "age": "21h ago",
    "duration": "15:29",
    "url": "https://youtu.be/4RjivuEt7zE",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "ybrKjSxviOs",
@@ -34,7 +34,7 @@
    "age": "3d ago",
    "duration": "13:56",
    "url": "https://youtu.be/ybrKjSxviOs",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "rkwVHEpigKc",
@@ -43,7 +43,7 @@
    "age": "11d ago",
    "duration": "17:16",
    "url": "https://youtu.be/rkwVHEpigKc",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "hVUz3-WcdoM",
@@ -52,7 +52,7 @@
    "age": "12d ago",
    "duration": "14:53",
    "url": "https://youtu.be/hVUz3-WcdoM",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "20R3Lw6wplQ",
@@ -61,7 +61,7 @@
    "age": "13d ago",
    "duration": "16:35",
    "url": "https://youtu.be/20R3Lw6wplQ",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "MEQ_oObMtKE",
@@ -70,16 +70,16 @@
    "age": "2w ago",
    "duration": "15:20",
    "url": "https://youtu.be/MEQ_oObMtKE",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "EvU7sVGGSEU",
    "title": "الجرس | أسماء بتظهر على السبورة بعد نص الليل",
-   "views": 566,
+   "views": 561,
    "age": "2w ago",
    "duration": "29:55",
    "url": "https://youtu.be/EvU7sVGGSEU",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "0NnR2-Agn_8",
@@ -88,7 +88,7 @@
    "age": "2w ago",
    "duration": "30:10",
    "url": "https://youtu.be/0NnR2-Agn_8",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "GdwfCa5XqPM",
@@ -97,7 +97,7 @@
    "age": "3w ago",
    "duration": "14:23",
    "url": "https://youtu.be/GdwfCa5XqPM",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "RnmLK_J_Mj0",
@@ -106,7 +106,7 @@
    "age": "3w ago",
    "duration": "25:50",
    "url": "https://youtu.be/RnmLK_J_Mj0",
-   "views_delta": null
+   "views_delta": 0
   },
   {
    "id": "9MFLx9iXjKQ",
@@ -115,8 +115,8 @@
    "age": "3w ago",
    "duration": "29:40",
    "url": "https://youtu.be/9MFLx9iXjKQ",
-   "views_delta": null
+   "views_delta": 0
   }
  ],
- "previous_snapshot_at": null
+ "previous_snapshot_at": "2026-12-30T12:31:31+02:00"
 }
