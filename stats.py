@@ -204,17 +204,21 @@ def main():
     for v in cur["videos"]:
         old = prev_videos.get(v["id"])
         if old and v["views"] is not None and old.get("views") is not None:
+            if v["views"] < old["views"]:
+                # views are monotonic: a lower reading is YouTube rounding ("1.4K")
+                # or a page that has not caught up, so keep the higher number
+                v["views"] = old["views"]
             v["views_delta"] = v["views"] - old["views"]
         else:
             v["views_delta"] = None
-        if v.get("views_delta") is not None and v["views_delta"] < 0:
-            v["views_delta"] = 0  # rounded K/M values jitter; views never drop
     new_ids = [v["id"] for v in cur["videos"] if prev and v["id"] not in prev_videos]
     subs_delta = (cur["subs"] - prev["subs"]) if (prev and cur["subs"] is not None
                                                   and prev.get("subs") is not None) else None
     total_views = sum(v["views"] or 0 for v in cur["videos"])
     prev_total = sum((v.get("views") or 0) for v in (prev or {}).get("videos", []))
     views_delta_total = (total_views - prev_total) if prev else None
+    if views_delta_total is not None and views_delta_total < 0:
+        views_delta_total = 0
 
     snap = {
         "generated_at": now.isoformat(timespec="seconds"),
