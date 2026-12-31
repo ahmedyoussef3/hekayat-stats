@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-30T12:32:51+02:00",
+ "generated_at": "2026-12-31T06:48:47+02:00",
  "channel": "@hekayat3elfagr",
  "name": "حكايات3الفجر",
  "subs": 48,
  "subs_delta": 0,
  "video_count": 24,
- "total_views_recent": 6094,
- "views_delta_total": 0,
+ "total_views_recent": 6309,
+ "views_delta_total": 215,
  "new_video_ids": [],
  "videos": [
   {
    "id": "VvXcx-a81HY",
    "title": "رجع من ليبيا بعد ٣٥ سنة.. لقى شهادة وفاة باسمه",
-   "views": 4,
-   "age": "2h ago",
+   "views": 85,
+   "age": "20h ago",
    "duration": "12:11",
    "url": "https://youtu.be/VvXcx-a81HY",
-   "views_delta": 0
+   "views_delta": 81
   },
   {
    "id": "4RjivuEt7zE",
    "title": "عاشت ١٢ سنة باسم مش اسمها | رسالة من رقم غريب",
-   "views": 30,
-   "age": "22h ago",
+   "views": 47,
+   "age": "1d ago",
    "duration": "15:29",
    "url": "https://youtu.be/4RjivuEt7zE",
-   "views_delta": 0
+   "views_delta": 17
   },
   {
    "id": "ybrKjSxviOs",
    "title": "٥ جوه فيلا الرحاب.. والباب مقفول من جوه",
-   "views": 195,
-   "age": "3d ago",
+   "views": 196,
+   "age": "4d ago",
    "duration": "13:56",
    "url": "https://youtu.be/ybrKjSxviOs",
-   "views_delta": 0
+   "views_delta": 1
   },
   {
    "id": "rkwVHEpigKc",
    "title": "سيخ حديد ٤٠ سم جنب جثتين ومفيش حاجة اتسرقت | لغز قصر أندراوس في الأقصر",
    "views": 1400,
-   "age": "11d ago",
+   "age": "12d ago",
    "duration": "17:16",
    "url": "https://youtu.be/rkwVHEpigKc",
    "views_delta": 0
@@ -48,20 +48,20 @@
   {
    "id": "hVUz3-WcdoM",
    "title": "لغز اختفاء رضا هلال نائب رئيس تحرير الأهرام",
-   "views": 651,
-   "age": "12d ago",
+   "views": 653,
+   "age": "13d ago",
    "duration": "14:53",
    "url": "https://youtu.be/hVUz3-WcdoM",
-   "views_delta": 0
+   "views_delta": 2
   },
   {
    "id": "20R3Lw6wplQ",
    "title": "غنمة ضاعت… وكشفت كنز ملوك مصر | حكاية حقيقية",
-   "views": 283,
+   "views": 284,
    "age": "13d ago",
    "duration": "16:35",
    "url": "https://youtu.be/20R3Lw6wplQ",
-   "views_delta": 0
+   "views_delta": 1
   },
   {
    "id": "MEQ_oObMtKE",
@@ -75,20 +75,20 @@
   {
    "id": "EvU7sVGGSEU",
    "title": "الجرس | أسماء بتظهر على السبورة بعد نص الليل",
-   "views": 566,
+   "views": 578,
    "age": "2w ago",
    "duration": "29:55",
    "url": "https://youtu.be/EvU7sVGGSEU",
-   "views_delta": 0
+   "views_delta": 12
   },
   {
    "id": "0NnR2-Agn_8",
    "title": "الجواب الأخير | حكاية مصرية من قرية جنب سوهاج",
-   "views": 2500,
+   "views": 2600,
    "age": "2w ago",
    "duration": "30:10",
    "url": "https://youtu.be/0NnR2-Agn_8",
-   "views_delta": 0
+   "views_delta": 100
   },
   {
    "id": "GdwfCa5XqPM",
@@ -102,11 +102,11 @@
   {
    "id": "RnmLK_J_Mj0",
    "title": "كل ليلة تلاتة وسبعه، حد يخبط بابه",
-   "views": 112,
+   "views": 113,
    "age": "3w ago",
    "duration": "25:50",
    "url": "https://youtu.be/RnmLK_J_Mj0",
-   "views_delta": 0
+   "views_delta": 1
   },
   {
    "id": "9MFLx9iXjKQ",
@@ -118,5 +118,5 @@
    "views_delta": 0
   }
  ],
- "previous_snapshot_at": "2026-12-30T12:31:31+02:00"
+ "previous_snapshot_at": "2026-12-30T12:32:51+02:00"
 }
