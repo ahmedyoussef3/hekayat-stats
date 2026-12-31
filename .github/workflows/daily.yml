@@ -2,8 +2,8 @@ name: daily-channel-stats
 
 on:
   schedule:
-    # 04:00 UTC = 06:00 Cairo
-    - cron: "0 4 * * *"
+    # test schedule, replaced by the daily one once this proves the scheduler runs
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,14 +19,29 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Already ran today?
+        id: guard
+        run: |
+          today=$(TZ=Africa/Cairo date +%F)
+          last=$(python3 -c "import json;print(json.load(open('data/latest.json'))['generated_at'][:10])" 2>/dev/null || echo none)
+          echo "today=$today last=$last"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$today" = "$last" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Build the digest
+        if: steps.guard.outputs.skip != 'true'
         run: python stats.py
 
       - name: Commit the new snapshot
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "hekayat-stats-bot"
           git config user.email "actions@users.noreply.github.com"
