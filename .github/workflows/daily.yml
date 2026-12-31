@@ -51,5 +51,6 @@ jobs:
             echo "no changes"
           else
             git commit -m "stats: $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
             git push
           fi
